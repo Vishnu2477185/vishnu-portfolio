@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --luxury-bg: #F8FAFC;
+  --luxury-sec: #E2E8F0;
+  --luxury-blue: #2563EB;
+  --luxury-cyan: #38BDF8;
+  --luxury-text: #0F172A;
+  --luxury-muted: #475569;
+  --luxury-border: rgba(15, 23, 42, 0.06);
+  --luxury-glass: rgba(255, 255, 255, 0.5);
+  --luxury-shadow: 0 10px 30px rgba(37, 99, 235, 0.04);
+}
+
+.dark {
+  --luxury-bg: #050816;
+  --luxury-sec: #0F172A;
+  --luxury-blue: #2563EB;
+  --luxury-cyan: #22D3EE;
+  --luxury-text: #FFFFFF;
+  --luxury-muted: #CBD5E1;
+  --luxury-border: rgba(255, 255, 255, 0.06);
+  --luxury-glass: rgba(255, 255, 255, 0.03);
+  --luxury-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+@layer base {
+  body {
+    background-color: var(--luxury-bg);
+    color: var(--luxury-text);
+    overflow-x: hidden;
+    transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin: 0;
+    border-inline: none;
+    max-width: none;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--luxury-bg);
+  transition: background-color 0.4s ease;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--luxury-sec);
+  border-radius: 4px;
+  transition: background-color 0.4s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--luxury-blue);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: var(--luxury-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--luxury-border);
+  box-shadow: var(--luxury-shadow);
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background: var(--luxury-bg);
+  border-color: var(--luxury-blue);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.12);
+}
+
+.dark .glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.15);
+}
