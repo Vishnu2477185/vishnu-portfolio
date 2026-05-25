@@ -89,7 +89,7 @@ export default function Footer() {
             Vishnu Vardhan <span className="text-luxury-blue font-light">Nannamuri</span>
           </h3>
           <p className="font-sans text-xs text-luxury-muted tracking-wider uppercase font-semibold">
-            Computer Science Graduate • Data Analyst
+            Artificial Intelligence & Data Science Graduate • Data Analyst
           </p>
         </div>
 

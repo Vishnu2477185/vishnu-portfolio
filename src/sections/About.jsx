@@ -107,7 +107,7 @@ export default function About() {
               variants={itemVariants}
               className="font-sans text-base text-luxury-muted leading-relaxed mb-6"
             >
-              I am Vishnu Vardhan Nannamuri, a recent Computer Science Engineering graduate from QIS College of Engineering and Technology. Based in Hyderabad, I have a strong foundation in programming, data structures, and analytical problem-solving.
+              I am Vishnu Vardhan Nannamuri, a recent Artificial Intelligence & Data Science graduate from QIS College of Engineering and Technology. Based in Hyderabad, I have a strong foundation in programming, data structures, and analytical problem-solving.
             </motion.p>
             
             <motion.p 

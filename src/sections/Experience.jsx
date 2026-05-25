@@ -22,10 +22,10 @@ const timelineData = [
   {
     type: 'education',
     icon: BookOpen,
-    title: 'B.Tech in Computer Science Engineering',
+    title: 'B.Tech in Artificial Intelligence & Data Science',
     organization: 'QIS College of Engineering and Technology, Ongole',
     date: '2022 – 2026',
-    desc: 'Studying core Computer Science principles including programming, database schemas, SQL querying, data structures, algorithms, and analytical problem-solving. Graduating with a CGPA of 6.7.'
+    desc: 'Studying core Artificial Intelligence and Data Science principles including programming, machine learning, database schemas, SQL querying, data structures, algorithms, and analytical problem-solving. Graduating with a CGPA of 6.7.'
   }
 ];
 

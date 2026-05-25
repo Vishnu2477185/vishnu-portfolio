@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { FileText, Mail, ArrowDown } from 'lucide-react';
 import ParticleCanvas from '../components/ParticleCanvas';
 
-const roles = ["Computer Science Graduate", "Data Analyst", "Python Programmer"];
+const roles = ["Artificial Intelligence & Data Science Graduate", "Data Analyst", "Python Programmer"];
 
 export default function Hero() {
   const [text, setText] = useState("");
