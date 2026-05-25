@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { GraduationCap, Award, MapPin, Briefcase } from 'lucide-react';
 
 const stats = [
-  { icon: GraduationCap, title: 'Education', desc: 'B.Tech in CSE (2022 - 2026)' },
+  { icon: GraduationCap, title: 'Education', desc: 'B.Tech in AI & DS (2022 - 2026)' },
   { icon: Award, title: 'CGPA', desc: '6.7 - QIS College' },
   { icon: Briefcase, title: 'Core Projects', desc: 'AI System & Data Analysis' },
   { icon: MapPin, title: 'Location', desc: 'Hyderabad, Telangana' }
@@ -100,7 +100,7 @@ export default function About() {
               variants={itemVariants}
               className="font-sans text-xl sm:text-2xl font-bold text-luxury-text mb-4"
             >
-              Recent CSE Graduate & Aspiring Data Analyst
+              Recent AI & DS Graduate & Aspiring Data Analyst
             </motion.h3>
             
             <motion.p 
