@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import { GraduationCap, Award, MapPin, Briefcase } from 'lucide-react';
 
 const stats = [
-  { icon: GraduationCap, title: 'Education', desc: 'B.Tech in AI & DS (2022 - 2026)' },
-  { icon: Award, title: 'CGPA', desc: '6.7 - QIS College' },
+  { icon: GraduationCap, title: 'Education', desc: 'B.Tech in AI & DS (AIDS)' },
+  { icon: Award, title: 'CGPA', desc: '6.86 - QIS College' },
   { icon: Briefcase, title: 'Core Projects', desc: 'AI System & Data Analysis' },
   { icon: MapPin, title: 'Location', desc: 'Hyderabad, Telangana' }
 ];

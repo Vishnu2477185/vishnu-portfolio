@@ -25,7 +25,7 @@ const timelineData = [
     title: 'B.Tech in Artificial Intelligence & Data Science',
     organization: 'QIS College of Engineering and Technology, Ongole',
     date: '2022 – 2026',
-    desc: 'Studying core Artificial Intelligence and Data Science principles including programming, machine learning, database schemas, SQL querying, data structures, algorithms, and analytical problem-solving. Graduating with a CGPA of 6.7.'
+    desc: 'Studying core Artificial Intelligence and Data Science principles including programming, machine learning, database schemas, SQL querying, data structures, algorithms, and analytical problem-solving. Graduating with a CGPA of 6.86.'
   }
 ];
 
@@ -92,7 +92,7 @@ function TimelineItem({ item, index }) {
           {item.type === 'education' && (
             <div className={`flex flex-wrap gap-2 mt-4 ${isEven ? 'justify-start' : 'md:justify-end justify-start'}`}>
               <span className="font-sans text-[10px] font-bold px-2 py-0.5 rounded bg-luxury-bg border border-luxury-border text-luxury-blue">
-                CGPA: 6.7
+                CGPA: 6.86
               </span>
             </div>
           )}
