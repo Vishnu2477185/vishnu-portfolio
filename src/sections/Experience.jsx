@@ -14,10 +14,10 @@ const timelineData = [
   {
     type: 'certification',
     icon: ShieldCheck,
-    title: 'Full Stack Development Using Python',
+    title: 'Python Programming',
     organization: 'Udemy (Credential)',
     date: '2024',
-    desc: 'Completed training covering full-stack application development using Python, managing databases, building APIs, and implementing backend server logic.'
+    desc: 'Completed comprehensive course covering core Python programming, object-oriented concepts, libraries, modular development, and application building.'
   },
   {
     type: 'education',
